@@ -6,11 +6,9 @@
   <img src="github-new-banner.png" width="100%">
 </p>
 
-<!--
 <div align="center">
-  <a href="#"><img src="https://github-readme-stats.vercel.app/api?username=DanielIramain&show_icons=true&count_private=false&theme=github_dark" width="460px"></a>
+  <a href="#"><img src="https://github-stats-extended.vercel.app/api?username=DanielIramain&show_icons=true&count_private=false&theme=github_dark" width="460px"></a>
 </div>
--->
 
 ## Languages
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
