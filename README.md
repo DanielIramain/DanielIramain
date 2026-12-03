@@ -13,8 +13,7 @@
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=danieliramain"><img src="https://www.gitskins.com/api/section/hero?username=danieliramain&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F78036343%3Fu%3D3c198c28f179760648580a875cedbc1e59b59f67%26v%3D4" alt="danieliramain hero visual" /></a>
 </p>
 
-<p align="center"><b>Data-driven management:</b> Measure, analyze, decide <br/><sub>🎓 BSBA
-💻 Data Analytics | Data Engineering</sub></p>
+<p align="center"><b></b> 🎓 BSBA 💻 Data Analytics | Data Engineering <br/><sub>Data-driven management: Measure, analyze, decide</sub></p>
 
 <p align="center"><a href="https://github.com/danieliramain">GitHub</a></p>
 
